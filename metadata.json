@@ -1,0 +1,5 @@
+{
+  "name": "Jazan Explorer",
+  "description": "Explore the city of Jazan with real-time map data and local insights powered by Gemini and Google Maps.",
+  "requestFramePermissions": ["geolocation"]
+}
